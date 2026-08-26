@@ -6,6 +6,7 @@
   --gold-soft: #e4d2b0;
   --parchment: #f3eee4;
   --cream: #faf7f1;
+  --cream-muted: color-mix(in srgb, var(--cream) 82%, var(--gold-soft));
   --stone: #5e5a53;
   --line: rgba(196, 163, 106, 0.38);
   --white: #fffaf3;
@@ -350,6 +351,10 @@ main {
   font-style: italic;
   font-weight: 500;
   color: var(--gold-soft);
+}
+
+.hero .lede {
+  color: var(--cream-muted);
 }
 
 .hero-actions {
