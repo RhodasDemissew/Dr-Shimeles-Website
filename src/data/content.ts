@@ -61,8 +61,8 @@ export const memberships = [
 ]
 
 export const hours = [
-  { day: 'Monday', time: '8:00 AM – 4:00 PM' },
-  { day: 'Wednesday', time: '9:00 AM – 5:00 PM' },
+  { day: 'Monday', time: '8:00 AM to 4:00 PM' },
+  { day: 'Wednesday', time: '9:00 AM to 5:00 PM' },
 ]
 
 export const hoursNote =
@@ -122,7 +122,7 @@ export const procedures: Procedure[] = [
     summary:
       'Not every jaw-joint problem needs an operation. When surgery is appropriate, the goal is to reduce pain and improve jaw movement.',
     details: [
-      'Evaluation comes first — many TMJ conditions are managed without surgery.',
+      'Evaluation comes first. Many TMJ conditions are managed without surgery.',
       'Surgery is reserved for selected cases after a full assessment.',
       'Recovery guidance is part of the treatment plan.',
     ],
@@ -220,7 +220,7 @@ export const articles: Article[] = [
     body: [
       'Injuries to the face and jaws are different from injuries to an arm or leg. The pieces that are broken also have to meet so that teeth fit, the mouth opens, and the face looks like the person you know.',
       'A maxillofacial surgeon assesses fractures of the jaws, cheekbones, and related structures, and looks for injuries to teeth, nerves, and the airway. Treatment may involve wiring, plates, or other fixation, chosen so that the bite is restored as accurately as possible.',
-      'If you or a family member has a facial injury, seek emergency care first. Ask to be seen by a surgeon who regularly treats maxillofacial trauma. After the acute repair, follow-up is important — small bite changes are easier to address early.',
+      'If you or a family member has a facial injury, seek emergency care first. Ask to be seen by a surgeon who regularly treats maxillofacial trauma. After the acute repair, follow-up is important. Small bite changes are easier to address early.',
       'This page does not replace emergency care. For a new injury, go to a hospital. For planned follow-up with Dr. Shimelis, use the appointment request on this site.',
     ],
   },

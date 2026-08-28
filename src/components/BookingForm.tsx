@@ -32,7 +32,7 @@ export default function BookingForm({ compact = false }: BookingFormProps) {
         <p className="eyebrow">Request received</p>
         <h2>Thank you. Your consultation request is saved on this device.</h2>
         <p>
-          This is a demo form — it does not yet send a message to the hospital. Please also call
+          This is a demo form. It does not yet send a message to the hospital. Please also call
           Lancet General Hospital to confirm. Once Dr. Shimelis provides a WhatsApp or email, this
           form will be connected.
         </p>
@@ -119,7 +119,7 @@ export default function BookingForm({ compact = false }: BookingFormProps) {
         <button className="btn btn-gold" type="submit">
           Request appointment
         </button>
-        <p className="form-note">Demo only — saved in this browser until email is connected.</p>
+        <p className="form-note">Demo only. Saved in this browser until email is connected.</p>
       </div>
     </form>
   )

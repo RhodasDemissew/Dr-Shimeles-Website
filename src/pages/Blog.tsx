@@ -8,7 +8,7 @@ export default function Blog() {
       <PageHeader
         eyebrow="Journal"
         title="Notes for patients"
-        intro="Short, plain-language articles on common maxillofacial questions. These are educational — they are not personal medical advice."
+        intro="Short, plain-language articles on common maxillofacial questions. These are educational. They are not personal medical advice."
       />
       <section className="section">
         <div className="container">

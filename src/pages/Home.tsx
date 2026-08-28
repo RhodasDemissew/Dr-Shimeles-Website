@@ -23,7 +23,7 @@ export default function Home() {
               <span>Oral &amp; maxillofacial surgery, practiced with care.</span>
             </h1>
             <p className="lede">
-              Consultant surgeon for the jaws, face, and mouth — orthognathic surgery, implants,
+              Consultant surgeon for the jaws, face, and mouth: orthognathic surgery, implants,
               trauma, TMJ, and oral pathology.
             </p>
             <div className="hero-actions">
@@ -74,7 +74,7 @@ export default function Home() {
             <p className="eyebrow">Signature care</p>
             <h2>Surgery of the face, jaws, and mouth</h2>
             <p className="muted">
-              A focused surgical practice — not a general dental menu. Each procedure is explained
+              A focused surgical practice, not a general dental menu. Each procedure is explained
               in plain language.
             </p>
           </div>
@@ -104,7 +104,7 @@ export default function Home() {
             </Link>
           </div>
           <blockquote className="pullquote">
-            Individualized treatment plans, from evaluation through recovery — at Lancet General
+            Individualized treatment plans, from evaluation through recovery, at Lancet General
             Hospital and affiliated facilities in Addis Ababa.
           </blockquote>
         </div>
