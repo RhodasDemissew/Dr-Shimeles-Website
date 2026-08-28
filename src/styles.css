@@ -554,10 +554,15 @@ main {
 .text-link,
 .section-more a,
 .plain-list a,
-.faq-item a,
-.eyebrow a {
+.faq-item a {
   color: var(--teal);
   font-weight: 500;
+}
+
+.eyebrow a {
+  color: inherit;
+  font-weight: 500;
+  text-decoration: none;
 }
 
 .split {
@@ -593,6 +598,18 @@ main {
     linear-gradient(180deg, var(--ink), var(--teal-deep));
   color: var(--cream);
   padding: clamp(2.4rem, 6vw, 4.5rem) 0 3rem;
+}
+
+.hero .eyebrow,
+.cta-band .eyebrow,
+.footer .eyebrow,
+.page-header .eyebrow,
+.page-header .eyebrow a {
+  color: var(--gold-soft);
+}
+
+.page-header .eyebrow a:hover {
+  color: var(--gold);
 }
 
 .page-header .lede {
