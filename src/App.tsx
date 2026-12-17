@@ -1,16 +1,18 @@
-import { useEffect } from 'react'
+import { lazy, useEffect } from 'react'
 import { Route, Routes, useLocation } from 'react-router-dom'
 import Layout from './components/Layout'
-import About from './pages/About'
-import Article from './pages/Article'
-import Blog from './pages/Blog'
-import Book from './pages/Book'
-import Contact from './pages/Contact'
-import Expertise from './pages/Expertise'
 import Home from './pages/Home'
-import NotFound from './pages/NotFound'
-import Procedure from './pages/Procedure'
-import Reviews from './pages/Reviews'
+
+// The home page ships in the main bundle; every other page loads on first visit.
+const About = lazy(() => import('./pages/About'))
+const Article = lazy(() => import('./pages/Article'))
+const Blog = lazy(() => import('./pages/Blog'))
+const Book = lazy(() => import('./pages/Book'))
+const Contact = lazy(() => import('./pages/Contact'))
+const Expertise = lazy(() => import('./pages/Expertise'))
+const NotFound = lazy(() => import('./pages/NotFound'))
+const Procedure = lazy(() => import('./pages/Procedure'))
+const Reviews = lazy(() => import('./pages/Reviews'))
 
 function ScrollToTop() {
   const { pathname } = useLocation()

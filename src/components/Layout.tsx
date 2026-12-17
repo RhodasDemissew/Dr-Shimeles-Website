@@ -1,3 +1,4 @@
+import { Suspense } from 'react'
 import { Outlet } from 'react-router-dom'
 import { useLanguage } from '../i18n/LanguageContext'
 import Footer from './Footer'
@@ -13,7 +14,10 @@ export default function Layout() {
       </a>
       <Navbar />
       <main id="main">
-        <Outlet />
+        {/* Pages load on demand; the header and footer stay while one arrives. */}
+        <Suspense fallback={<div className="page-loading" />}>
+          <Outlet />
+        </Suspense>
       </main>
       <Footer />
     </div>

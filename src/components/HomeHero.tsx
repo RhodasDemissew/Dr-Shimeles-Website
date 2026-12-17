@@ -105,6 +105,8 @@ export default function HomeHero() {
         <img
           className="cover-portrait"
           src={site.heroPhotoUrl}
+          srcSet={`${site.heroPhotoSmallUrl} 560w, ${site.heroPhotoUrl} 821w`}
+          sizes="(max-width: 899px) min(78vw, 26rem), 24rem"
           alt=""
           width={821}
           height={1436}
@@ -143,7 +145,8 @@ export default function HomeHero() {
         ))}
       </dl>
 
-      <Link className="cover-badge" to="/book" aria-label={h.ctaPrimary}>
+      <Link className="cover-badge" to="/book">
+        <span className="sr-only">{h.ctaPrimary}</span>
         <svg viewBox="0 0 120 120" aria-hidden="true">
           <defs>
             <path id="cover-badge-path" d="M60 60 m-46 0 a46 46 0 1 1 92 0 a46 46 0 1 1 -92 0" />
