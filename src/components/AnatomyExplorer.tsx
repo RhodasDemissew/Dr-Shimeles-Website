@@ -13,6 +13,22 @@ export default function AnatomyExplorer() {
   const { ref, inView } = useInView<HTMLDivElement>(0.3)
   const current = procedures.find((item) => item.slug === active) ?? procedures[0]
 
+  /**
+   * Choosing from the list highlights an area on the skull. On phones the skull sits above
+   * the list, often off screen, so bring it into view when most of it is hidden.
+   */
+  function choose(slug: string) {
+    setActive(slug)
+    const plate = ref.current
+    if (!plate) return
+    const rect = plate.getBoundingClientRect()
+    const header = document.querySelector('.nav')?.getBoundingClientRect().bottom ?? 0
+    const visible = Math.min(rect.bottom, window.innerHeight) - Math.max(rect.top, header)
+    if (visible >= rect.height * 0.6) return
+    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+    plate.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth', block: 'start' })
+  }
+
   return (
     <section className="section explorer" aria-labelledby="explorer-title">
       <div className="container">
@@ -42,7 +58,7 @@ export default function AnatomyExplorer() {
                     type="button"
                     className={item.slug === active ? 'explorer-chip is-active' : 'explorer-chip'}
                     aria-pressed={item.slug === active}
-                    onClick={() => setActive(item.slug)}
+                    onClick={() => choose(item.slug)}
                   >
                     {item.title}
                   </button>

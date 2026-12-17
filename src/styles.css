@@ -2863,3 +2863,8 @@ main {
   min-height: 100vh;
   background: linear-gradient(180deg, var(--ink), var(--teal-deep) 40%, var(--page) 40%);
 }
+
+/* When the list scrolls the skull into view, stop below the sticky menu bar. */
+.explorer-plate {
+  scroll-margin-top: calc(var(--header) + 0.75rem);
+}
