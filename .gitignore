@@ -25,3 +25,6 @@ dist-ssr
 
 # Original high-res photos (kept locally, not deployed)
 originals
+
+# Playwright MCP output
+.playwright-mcp
