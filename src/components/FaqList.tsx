@@ -1,10 +1,11 @@
-import { faqs } from '../data/content'
+import { useLanguage } from '../i18n/LanguageContext'
 
 type FaqListProps = {
   limit?: number
 }
 
 export default function FaqList({ limit }: FaqListProps) {
+  const { faqs } = useLanguage().t.content
   const items = limit ? faqs.slice(0, limit) : faqs
 
   return (

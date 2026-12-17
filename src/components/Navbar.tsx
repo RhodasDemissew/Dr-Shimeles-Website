@@ -1,18 +1,22 @@
 import { useEffect, useState } from 'react'
 import { NavLink, useLocation } from 'react-router-dom'
-import { doctor } from '../data/content'
-
-const links = [
-  { to: '/', label: 'Home' },
-  { to: '/about', label: 'About' },
-  { to: '/expertise', label: 'Expertise' },
-  { to: '/blog', label: 'Blog' },
-  { to: '/contact', label: 'Contact' },
-]
+import { site } from '../data/site'
+import { useLanguage } from '../i18n/LanguageContext'
+import LanguageSwitcher from './LanguageSwitcher'
 
 export default function Navbar() {
   const [open, setOpen] = useState(false)
   const { pathname } = useLocation()
+  const { t } = useLanguage()
+
+  const links = [
+    { to: '/', label: t.nav.home },
+    { to: '/about', label: t.nav.about },
+    { to: '/expertise', label: t.nav.expertise },
+    { to: '/blog', label: t.nav.blog },
+    { to: '/reviews', label: t.nav.reviews },
+    { to: '/contact', label: t.nav.contact },
+  ]
 
   useEffect(() => {
     setOpen(false)
@@ -30,24 +34,27 @@ export default function Navbar() {
       <div className="nav-inner">
         <NavLink className="brand" to="/">
           <span className="brand-mark" aria-hidden="true">
-            {doctor.initials}
+            {site.initials}
           </span>
           <span className="brand-text">
-            <strong>{doctor.name}</strong>
-            <em>Maxillofacial Surgeon</em>
+            <strong>{t.content.doctor.name}</strong>
+            <em>{t.nav.tagline}</em>
           </span>
         </NavLink>
 
-        <button
-          className="nav-toggle"
-          type="button"
-          aria-expanded={open}
-          aria-controls="site-nav"
-          onClick={() => setOpen((value) => !value)}
-        >
-          <span className="sr-only">{open ? 'Close menu' : 'Open menu'}</span>
-          <span className={open ? 'burger is-open' : 'burger'} aria-hidden="true" />
-        </button>
+        <div className="nav-tools">
+          <LanguageSwitcher />
+          <button
+            className="nav-toggle"
+            type="button"
+            aria-expanded={open}
+            aria-controls="site-nav"
+            onClick={() => setOpen((value) => !value)}
+          >
+            <span className="sr-only">{open ? t.nav.closeMenu : t.nav.openMenu}</span>
+            <span className={open ? 'burger is-open' : 'burger'} aria-hidden="true" />
+          </button>
+        </div>
 
         <nav id="site-nav" className={open ? 'nav-links is-open' : 'nav-links'}>
           {links.map((link) => (
@@ -61,7 +68,7 @@ export default function Navbar() {
             </NavLink>
           ))}
           <NavLink className="btn btn-gold nav-cta" to="/book">
-            Book consultation
+            {t.nav.book}
           </NavLink>
         </nav>
       </div>

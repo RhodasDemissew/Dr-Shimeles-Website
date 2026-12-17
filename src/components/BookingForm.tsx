@@ -1,27 +1,38 @@
 import { useState, type FormEvent } from 'react'
-import { hospitals, procedures } from '../data/content'
 import { saveBookingRequest } from '../data/booking'
+import { useLanguage } from '../i18n/LanguageContext'
 
 type BookingFormProps = {
   compact?: boolean
 }
 
-const empty = {
-  name: '',
-  phone: '',
-  hospital: hospitals[0].name,
-  procedure: '',
-  preferredDay: '',
-  message: '',
-}
-
 export default function BookingForm({ compact = false }: BookingFormProps) {
+  const { t } = useLanguage()
+  const procedures = t.content.procedures
+  const hospitals = t.content.hospitals.filter((item) => item.current)
+  const f = t.form
+
+  const empty = {
+    name: '',
+    phone: '',
+    hospital: hospitals[0].name,
+    procedure: '',
+    preferredDay: '',
+    message: '',
+  }
+
   const [form, setForm] = useState(empty)
   const [submitted, setSubmitted] = useState(false)
 
+  // Hospital names differ per language; fall back to the first one if the
+  // stored choice is not in the current list (e.g. after switching language).
+  const hospital = hospitals.some((item) => item.name === form.hospital)
+    ? form.hospital
+    : hospitals[0].name
+
   function onSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault()
-    saveBookingRequest(form)
+    saveBookingRequest({ ...form, hospital })
     setSubmitted(true)
     setForm(empty)
   }
@@ -29,15 +40,11 @@ export default function BookingForm({ compact = false }: BookingFormProps) {
   if (submitted) {
     return (
       <div className="form-success" role="status">
-        <p className="eyebrow">Request received</p>
-        <h2>Thank you. Your consultation request is saved on this device.</h2>
-        <p>
-          This is a demo form. It does not yet send a message to the hospital. Please also call
-          Lancet General Hospital to confirm. Once Dr. Shimelis provides a WhatsApp or email, this
-          form will be connected.
-        </p>
+        <p className="eyebrow">{f.successEyebrow}</p>
+        <h2>{f.successTitle}</h2>
+        <p>{f.successText}</p>
         <button className="btn btn-outline" type="button" onClick={() => setSubmitted(false)}>
-          Send another request
+          {f.sendAnother}
         </button>
       </div>
     )
@@ -46,7 +53,7 @@ export default function BookingForm({ compact = false }: BookingFormProps) {
   return (
     <form className={compact ? 'form is-compact' : 'form'} onSubmit={onSubmit}>
       <label>
-        Full name
+        {f.name}
         <input
           required
           name="name"
@@ -56,22 +63,22 @@ export default function BookingForm({ compact = false }: BookingFormProps) {
         />
       </label>
       <label>
-        Phone
+        {f.phone}
         <input
           required
           name="phone"
           type="tel"
           autoComplete="tel"
-          placeholder="+251 …"
+          placeholder={f.phonePlaceholder}
           value={form.phone}
           onChange={(event) => setForm({ ...form, phone: event.target.value })}
         />
       </label>
       <label>
-        Preferred hospital
+        {f.hospital}
         <select
           name="hospital"
-          value={form.hospital}
+          value={hospital}
           onChange={(event) => setForm({ ...form, hospital: event.target.value })}
         >
           {hospitals.map((item) => (
@@ -82,32 +89,32 @@ export default function BookingForm({ compact = false }: BookingFormProps) {
         </select>
       </label>
       <label>
-        Area of interest
+        {f.procedure}
         <select
           name="procedure"
           value={form.procedure}
           onChange={(event) => setForm({ ...form, procedure: event.target.value })}
         >
-          <option value="">Select a procedure</option>
+          <option value="">{f.procedurePlaceholder}</option>
           {procedures.map((item) => (
-            <option key={item.slug} value={item.title}>
+            <option key={item.slug} value={item.slug}>
               {item.title}
             </option>
           ))}
-          <option value="General consultation">General consultation</option>
+          <option value="general-consultation">{f.generalConsultation}</option>
         </select>
       </label>
       <label>
-        Preferred day
+        {f.preferredDay}
         <input
           name="preferredDay"
-          placeholder="Monday, Wednesday, or another day"
+          placeholder={f.preferredDayPlaceholder}
           value={form.preferredDay}
           onChange={(event) => setForm({ ...form, preferredDay: event.target.value })}
         />
       </label>
       <label className="form-full">
-        Message
+        {f.message}
         <textarea
           name="message"
           rows={compact ? 4 : 5}
@@ -117,9 +124,9 @@ export default function BookingForm({ compact = false }: BookingFormProps) {
       </label>
       <div className="form-full form-actions">
         <button className="btn btn-gold" type="submit">
-          Request appointment
+          {f.submit}
         </button>
-        <p className="form-note">Demo only. Saved in this browser until email is connected.</p>
+        <p className="form-note">{f.note}</p>
       </div>
     </form>
   )

@@ -1,18 +1,20 @@
-import { doctor } from '../data/content'
+import { site } from '../data/site'
+import { useLanguage } from '../i18n/LanguageContext'
 
 export default function Portrait() {
-  if (doctor.photoUrl) {
+  const name = useLanguage().t.content.doctor.name
+
+  if (site.photoUrl) {
     return (
       <figure className="portrait portrait-photo">
-        <img src={doctor.photoUrl} alt={doctor.name} />
+        <img src={site.photoUrl} alt={name} width={781} height={1013} decoding="async" />
       </figure>
     )
   }
 
   return (
-    <figure className="portrait portrait-placeholder" aria-label={`${doctor.name} portrait placeholder`}>
-      <span className="portrait-initials">{doctor.initials}</span>
-      <figcaption>Portrait to be added</figcaption>
+    <figure className="portrait portrait-placeholder" aria-label={name}>
+      <span className="portrait-initials">{site.initials}</span>
     </figure>
   )
 }
