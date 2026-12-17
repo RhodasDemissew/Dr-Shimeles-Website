@@ -8,7 +8,9 @@ import Book from './pages/Book'
 import Contact from './pages/Contact'
 import Expertise from './pages/Expertise'
 import Home from './pages/Home'
+import NotFound from './pages/NotFound'
 import Procedure from './pages/Procedure'
+import Reviews from './pages/Reviews'
 
 function ScrollToTop() {
   const { pathname } = useLocation()
@@ -33,7 +35,9 @@ export default function App() {
           <Route path="/blog" element={<Blog />} />
           <Route path="/blog/:slug" element={<Article />} />
           <Route path="/book" element={<Book />} />
+          <Route path="/reviews" element={<Reviews />} />
           <Route path="/contact" element={<Contact />} />
+          <Route path="*" element={<NotFound />} />
         </Route>
       </Routes>
     </>
