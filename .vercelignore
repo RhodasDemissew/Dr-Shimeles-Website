@@ -1,0 +1,12 @@
+# Only what the build needs goes to Vercel (it builds the site itself).
+# Private originals, notes, scripts and local output stay on this computer.
+/*
+!index.html
+!package.json
+!package-lock.json
+!tsconfig.json
+!vite.config.ts
+!vercel.json
+!public
+!src
+!.env.production

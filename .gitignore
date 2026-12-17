@@ -28,3 +28,7 @@ originals
 
 # Playwright MCP output
 .playwright-mcp
+
+.vercel
+.env*
+!.env.production
