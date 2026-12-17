@@ -1,25 +1,52 @@
-import { Link, Navigate, useParams } from 'react-router-dom'
-import { articles, getArticle } from '../data/content'
+import { Link, Navigate, useNavigate, useParams } from 'react-router-dom'
+import RiseText from '../components/RiseText'
+import Skull3D from '../components/Skull3D'
+import Seo from '../components/Seo'
+import { getArticle } from '../i18n/content'
+import { useLanguage } from '../i18n/LanguageContext'
 
 export default function Article() {
   const { slug } = useParams()
-  const article = slug ? getArticle(slug) : undefined
+  const { t } = useLanguage()
+  const navigate = useNavigate()
+  const article = slug ? getArticle(t.content, slug) : undefined
 
   if (!article) {
     return <Navigate to="/blog" replace />
   }
 
-  const others = articles.filter((item) => item.slug !== article.slug)
+  const others = t.content.articles.filter((item) => item.slug !== article.slug)
 
   return (
     <article>
-      <header className="page-header">
-        <div className="container narrow">
-          <p className="eyebrow">
-            <Link to="/blog">Journal</Link> · {article.date}
-          </p>
-          <h1>{article.title}</h1>
-          <p className="lede">{article.excerpt}</p>
+      <Seo title={article.title} description={article.excerpt} />
+      <header className="page-header page-header-plate page-header-article">
+        <div className="container header-plate-grid">
+          <div>
+            <p className="eyebrow">
+              <Link to="/blog">{t.article.breadcrumb}</Link> · {article.date}
+            </p>
+            <h1 key={article.slug}>
+              <RiseText text={article.title} />
+            </h1>
+            <p className="lede">{article.excerpt}</p>
+          </div>
+          <div className="header-plate header-skull">
+            {/* The same turnable skull as the procedure pages, lit on the article's topic.
+                Its hotspots open the matching procedure. */}
+            <Skull3D
+              procedures={t.content.procedures}
+              active={article.illustration}
+              onSelect={(next) => navigate(`/expertise/${next}`)}
+              drawing
+              labels={{
+                stage: `${t.explorer.stageLabel}: ${article.title}`,
+                dragHint: t.explorer.dragHint,
+                jaw: t.explorer.jawLabel,
+                reset: t.explorer.resetView,
+              }}
+            />
+          </div>
         </div>
       </header>
 
@@ -30,7 +57,7 @@ export default function Article() {
           ))}
           <p>
             <Link className="btn btn-gold" to="/book">
-              Request a consultation
+              {t.article.cta}
             </Link>
           </p>
         </div>
@@ -38,7 +65,7 @@ export default function Article() {
 
       <section className="section section-alt">
         <div className="container">
-          <p className="eyebrow">More notes</p>
+          <p className="eyebrow">{t.article.more}</p>
           <ul className="plain-list">
             {others.map((item) => (
               <li key={item.slug}>

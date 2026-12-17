@@ -1,20 +1,27 @@
+import { Link } from 'react-router-dom'
+import Marquee from '../components/Marquee'
 import PageHeader from '../components/PageHeader'
 import Portrait from '../components/Portrait'
-import { biography, education, hospitals, memberships } from '../data/content'
+import Seo from '../components/Seo'
+import { useLanguage } from '../i18n/LanguageContext'
 
 export default function About() {
+  const { t } = useLanguage()
+  const a = t.about
+  const { biography, education, hospitals, memberships, procedures } = t.content
+  const current = hospitals.filter((item) => item.current)
+  const previous = hospitals.filter((item) => !item.current)
+
   return (
     <>
-      <PageHeader
-        eyebrow="The surgeon"
-        title="About Dr. Shimelis Megersa"
-        intro="Consultant oral and maxillofacial surgeon in Addis Ababa, with training at Jimma University and St. Paul’s Hospital Millennium Medical College."
-      />
+      <Seo title={a.seoTitle} description={a.seoDescription} />
+      <PageHeader eyebrow={a.eyebrow} title={a.title} intro={a.intro} />
 
       <section className="section">
         <div className="container split split-about">
           <Portrait />
           <div className="prose">
+            <p className="about-lead">{biography.lead}</p>
             {biography.paragraphs.map((paragraph) => (
               <p key={paragraph}>{paragraph}</p>
             ))}
@@ -23,55 +30,76 @@ export default function About() {
       </section>
 
       <section className="section section-alt">
-        <div className="container">
-          <div className="section-head">
-            <p className="eyebrow">Training</p>
-            <h2>Education</h2>
+        <div className="container about-columns">
+          <div>
+            <p className="eyebrow">{a.trainingEyebrow}</p>
+            <h2>{a.educationTitle}</h2>
+            <ol className="timeline">
+              {education.map((item, index) => (
+                <li key={item.title}>
+                  <span>{String(index + 1).padStart(2, '0')}</span>
+                  <div>
+                    <h3>{item.title}</h3>
+                    <p>{item.place}</p>
+                  </div>
+                </li>
+              ))}
+            </ol>
           </div>
-          <ol className="timeline">
-            {education.map((item, index) => (
-              <li key={item.title}>
-                <span>{String(index + 1).padStart(2, '0')}</span>
-                <div>
-                  <h3>{item.title}</h3>
-                  <p>{item.place}</p>
-                </div>
-              </li>
-            ))}
-          </ol>
+
+          <div className="about-aside">
+            <div className="aside-card">
+              <p className="eyebrow">{a.societiesEyebrow}</p>
+              <h3>{a.membershipsTitle}</h3>
+              <ul className="member-list">
+                {memberships.map((item) => (
+                  <li key={item}>{item}</li>
+                ))}
+              </ul>
+            </div>
+            <div className="aside-card">
+              <h3>{a.focusTitle}</h3>
+              <ul className="focus-list">
+                {procedures.map((item) => (
+                  <li key={item.slug}>
+                    <Link to={`/expertise/${item.slug}`}>{item.title}</Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </div>
         </div>
       </section>
 
       <section className="section">
-        <div className="container split">
-          <div>
-            <p className="eyebrow">Where he practices</p>
-            <h2>Hospitals and clinics</h2>
-            <p className="muted">
-              Current consultant role at Lancet General Hospital, with prior and affiliated
-              practice at other facilities in Addis Ababa.
-            </p>
+        <div className="container">
+          <div className="section-head">
+            <p className="eyebrow">{a.practiceEyebrow}</p>
+            <h2>{a.practiceTitle}</h2>
+            <p className="muted">{a.practiceIntro}</p>
           </div>
-          <ul className="affiliation-list">
-            {hospitals.map((item) => (
-              <li key={item.name}>
-                <strong>{item.name}</strong>
-                <span>{item.role}</span>
-              </li>
-            ))}
-          </ul>
+        </div>
+        <div className="marquee-group">
+          <div className="container">
+            <h3 className="group-label">{a.currentLabel}</h3>
+          </div>
+          <Marquee items={current} label={a.currentLabel} />
+          <div className="container">
+            <h3 className="group-label">{a.previousLabel}</h3>
+          </div>
+          <Marquee items={previous} reverse label={a.previousLabel} />
         </div>
       </section>
 
-      <section className="section section-alt">
-        <div className="container">
-          <p className="eyebrow">Professional societies</p>
-          <h2>Memberships</h2>
-          <ul className="chip-list">
-            {memberships.map((item) => (
-              <li key={item}>{item}</li>
-            ))}
-          </ul>
+      <section className="cta-band">
+        <div className="container cta-inner">
+          <div>
+            <h2>{a.ctaTitle}</h2>
+            <p>{a.ctaText}</p>
+          </div>
+          <Link className="btn btn-gold" to="/book">
+            {a.ctaButton}
+          </Link>
         </div>
       </section>
     </>

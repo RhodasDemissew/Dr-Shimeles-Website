@@ -1,20 +1,25 @@
 import { Link } from 'react-router-dom'
+import Atlas from '../components/Atlas'
 import PageHeader from '../components/PageHeader'
-import { articles } from '../data/content'
+import Seo from '../components/Seo'
+import { useLanguage } from '../i18n/LanguageContext'
 
 export default function Blog() {
+  const { t } = useLanguage()
+  const b = t.blog
+
   return (
     <>
-      <PageHeader
-        eyebrow="Journal"
-        title="Notes for patients"
-        intro="Short, plain-language articles on common maxillofacial questions. These are educational. They are not personal medical advice."
-      />
+      <Seo title={b.seoTitle} description={b.seoDescription} />
+      <PageHeader eyebrow={b.eyebrow} title={b.title} intro={b.intro} />
       <section className="section">
         <div className="container">
           <div className="card-grid card-grid-3">
-            {articles.map((item) => (
-              <Link className="card card-article" to={`/blog/${item.slug}`} key={item.slug}>
+            {t.content.articles.map((item) => (
+              <Link className="card card-article card-plate" to={`/blog/${item.slug}`} key={item.slug}>
+                <div className="plate">
+                  <Atlas focus={item.illustration} cropped />
+                </div>
                 <time>{item.date}</time>
                 <h3>{item.title}</h3>
                 <p>{item.excerpt}</p>

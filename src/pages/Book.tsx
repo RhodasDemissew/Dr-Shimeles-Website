@@ -1,22 +1,25 @@
 import BookingForm from '../components/BookingForm'
 import PageHeader from '../components/PageHeader'
-import { doctor, hours, hoursNote } from '../data/content'
+import Seo from '../components/Seo'
+import { site } from '../data/site'
+import { useLanguage } from '../i18n/LanguageContext'
 
 export default function Book() {
+  const { t } = useLanguage()
+  const b = t.book
+  const { doctor, hours, hoursNote } = t.content
+
   return (
     <>
-      <PageHeader
-        eyebrow="Appointments"
-        title="Request a consultation"
-        intro="Tell us how to reach you and what you would like to discuss. This demo saves the request in your browser until a hospital email or WhatsApp number is connected."
-      />
+      <Seo title={b.seoTitle} description={b.seoDescription} />
+      <PageHeader eyebrow={b.eyebrow} title={b.title} intro={b.intro} />
 
       <section className="section">
         <div className="container split split-book">
           <BookingForm />
           <aside className="aside-card">
-            <p className="eyebrow">Lancet General Hospital</p>
-            <h2>Consultation hours</h2>
+            <p className="eyebrow">{doctor.currentHospital}</p>
+            <h2>{b.hoursTitle}</h2>
             <ul className="hours">
               {hours.map((item) => (
                 <li key={item.day}>
@@ -26,16 +29,20 @@ export default function Book() {
               ))}
             </ul>
             <p className="muted">{hoursNote}</p>
-            {doctor.whatsapp ? (
-              <a
-                className="btn btn-outline"
-                href={`https://wa.me/${doctor.whatsapp.replace(/\D/g, '')}`}
-              >
-                WhatsApp
+            {site.whatsapp ? (
+              <a className="btn btn-outline" href={`https://wa.me/${site.whatsapp.replace(/\D/g, '')}`}>
+                {b.whatsapp}
               </a>
             ) : (
-              <p className="muted">WhatsApp will appear here once a number is confirmed.</p>
+              <p className="muted">{b.whatsappPending}</p>
             )}
+            <div className="aside-divider" />
+            <h3>{b.bringTitle}</h3>
+            <ul className="check-list">
+              {b.bringItems.map((item) => (
+                <li key={item}>{item}</li>
+              ))}
+            </ul>
           </aside>
         </div>
       </section>

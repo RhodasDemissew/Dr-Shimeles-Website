@@ -1,25 +1,53 @@
-import { Link, Navigate, useParams } from 'react-router-dom'
-import { getProcedure, procedures } from '../data/content'
+import { Link, Navigate, useNavigate, useParams } from 'react-router-dom'
+import Atlas from '../components/Atlas'
+import PatientJourney from '../components/PatientJourney'
+import RiseText from '../components/RiseText'
+import Seo from '../components/Seo'
+import Skull3D from '../components/Skull3D'
+import { getProcedure } from '../i18n/content'
+import { useLanguage } from '../i18n/LanguageContext'
 
 export default function Procedure() {
   const { slug } = useParams()
-  const procedure = slug ? getProcedure(slug) : undefined
+  const navigate = useNavigate()
+  const { t } = useLanguage()
+  const p = t.procedure
+  const procedure = slug ? getProcedure(t.content, slug) : undefined
 
   if (!procedure) {
     return <Navigate to="/expertise" replace />
   }
 
-  const related = procedures.filter((item) => item.slug !== procedure.slug).slice(0, 3)
+  const related = t.content.procedures.filter((item) => item.slug !== procedure.slug).slice(0, 3)
 
   return (
     <>
-      <header className="page-header">
-        <div className="container">
-          <p className="eyebrow">
-            <Link to="/expertise">Expertise</Link>
-          </p>
-          <h1>{procedure.title}</h1>
-          <p className="lede">{procedure.summary}</p>
+      <Seo title={procedure.title} description={procedure.summary} />
+      <header className="page-header page-header-plate">
+        <div className="container header-plate-grid">
+          <div>
+            <p className="eyebrow">
+              <Link to="/expertise">{p.breadcrumb}</Link>
+            </p>
+            <h1 key={procedure.slug}>
+              <RiseText text={procedure.title} />
+            </h1>
+            <p className="lede">{procedure.summary}</p>
+          </div>
+          <div className="header-plate header-skull">
+            <Skull3D
+              procedures={t.content.procedures}
+              active={procedure.slug}
+              onSelect={(next) => navigate(`/expertise/${next}`)}
+              drawing
+              labels={{
+                stage: `${t.explorer.stageLabel}: ${procedure.title}`,
+                dragHint: t.explorer.dragHint,
+                jaw: t.explorer.jawLabel,
+                reset: t.explorer.resetView,
+              }}
+            />
+          </div>
         </div>
       </header>
 
@@ -31,24 +59,40 @@ export default function Procedure() {
                 <li key={item}>{item}</li>
               ))}
             </ul>
-            <p>
-              A consultation is the place to decide whether this procedure is appropriate for you.
-              Bring any scans or referral letters you already have.
-            </p>
+            <p>{p.consultNote}</p>
             <Link className="btn btn-gold" to="/book">
-              Request a consultation
+              {p.cta}
             </Link>
           </div>
           <aside className="aside-card">
-            <p className="eyebrow">Also offered</p>
-            <ul className="plain-list">
-              {related.map((item) => (
-                <li key={item.slug}>
-                  <Link to={`/expertise/${item.slug}`}>{item.title}</Link>
-                </li>
+            <h3>{t.book.bringTitle}</h3>
+            <ul className="check-list">
+              {t.book.bringItems.map((item) => (
+                <li key={item}>{item}</li>
               ))}
             </ul>
           </aside>
+        </div>
+      </section>
+
+      <PatientJourney />
+
+      <section className="section section-alt">
+        <div className="container">
+          <div className="section-head">
+            <h2>{p.relatedTitle}</h2>
+          </div>
+          <div className="card-grid card-grid-3">
+            {related.map((item) => (
+              <Link className="card card-plate" to={`/expertise/${item.slug}`} key={item.slug}>
+                <div className="plate">
+                  <Atlas focus={item.slug} cropped />
+                </div>
+                <h3>{item.title}</h3>
+                <p>{item.short}</p>
+              </Link>
+            ))}
+          </div>
         </div>
       </section>
     </>
