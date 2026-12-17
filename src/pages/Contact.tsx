@@ -7,9 +7,12 @@ import { site } from '../data/site'
 import { useLanguage } from '../i18n/LanguageContext'
 
 export default function Contact() {
-  const { t } = useLanguage()
+  const { t, lang } = useLanguage()
   const c = t.contact
   const { doctor, hospitals, hours, hoursNote } = t.content
+  const query = encodeURIComponent(site.mapQuery)
+  const mapEmbed = `https://maps.google.com/maps?q=${query}&z=15&hl=${lang}&output=embed`
+  const mapLink = `https://www.google.com/maps/search/?api=1&query=${query}`
 
   return (
     <>
@@ -70,7 +73,29 @@ export default function Contact() {
         </div>
       </section>
 
-      <section className="section section-alt">
+      <section className="section section-alt map-band">
+        <div className="container map-grid">
+          <div>
+            <p className="eyebrow">{c.mapEyebrow}</p>
+            <h2>{c.mapTitle}</h2>
+            <p>{c.mapText}</p>
+            <a className="btn btn-outline" href={mapLink} target="_blank" rel="noopener noreferrer">
+              {c.mapOpen}
+            </a>
+          </div>
+          <div className="map-frame">
+            <iframe
+              title={c.mapFrameTitle}
+              src={mapEmbed}
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+              allowFullScreen
+            />
+          </div>
+        </div>
+      </section>
+
+      <section className="section">
         <div className="container split">
           <div>
             <p className="eyebrow">{c.faqEyebrow}</p>

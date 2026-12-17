@@ -65,7 +65,7 @@ export default function Procedure() {
             </Link>
           </div>
           <aside className="aside-card">
-            <h3>{t.book.bringTitle}</h3>
+            <h2 className="aside-title">{t.book.bringTitle}</h2>
             <ul className="check-list">
               {t.book.bringItems.map((item) => (
                 <li key={item}>{item}</li>

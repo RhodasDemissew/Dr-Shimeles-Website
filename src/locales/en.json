@@ -24,13 +24,8 @@
     "lede": "Consultant surgeon for the jaws, face, and mouth: orthognathic surgery, implants, trauma, TMJ, and oral pathology.",
     "ctaPrimary": "Request a consultation",
     "ctaSecondary": "View expertise",
-    "metaPractice": "Practice",
     "metaConsultations": "Consultations",
     "stripLabel": "Hospitals & clinics",
-    "signatureEyebrow": "Signature care",
-    "signatureTitle": "Surgery of the face, jaws, and mouth",
-    "signatureIntro": "A focused surgical practice, not a general dental menu. Each procedure is explained in plain language.",
-    "allProcedures": "All procedures",
     "aboutEyebrow": "About",
     "aboutLink": "Education, hospitals, and memberships",
     "pullquote": "Individualized treatment plans, from evaluation through recovery, at Lancet General Hospital and affiliated facilities in Addis Ababa.",
@@ -46,9 +41,7 @@
     "reviewsTitle": "Have you been treated by Dr. Shimelis?",
     "reviewsText": "Your experience helps other patients know what to expect. Reviews are checked before they are published.",
     "reviewsCta": "Share your experience",
-    "reviewsLink": "Read patient reviews",
-    "metaFocus": "Focus",
-    "metaFocusValue": "{n} surgical areas"
+    "reviewsLink": "Read patient reviews"
   },
   "about": {
     "seoTitle": "About",
@@ -119,7 +112,6 @@
     "breadcrumb": "Expertise",
     "consultNote": "A consultation is the place to decide whether this procedure is appropriate for you. Bring any scans or referral letters you already have.",
     "cta": "Request a consultation",
-    "alsoOffered": "Also offered",
     "relatedTitle": "Other procedures"
   },
   "blog": {
@@ -166,7 +158,12 @@
     "faqTitle": "Frequently asked questions",
     "locationsTitle": "Where he sees patients",
     "emergencyTitle": "For a new injury",
-    "emergencyText": "If you have a fresh injury to the face or jaw, go straight to a hospital emergency department. Do not wait for an appointment."
+    "emergencyText": "If you have a fresh injury to the face or jaw, go straight to a hospital emergency department. Do not wait for an appointment.",
+    "mapEyebrow": "Map",
+    "mapTitle": "Finding Lancet General Hospital",
+    "mapText": "Consultations take place at Lancet General Hospital in Addis Ababa. Use the map for directions, or open it in Google Maps on your phone.",
+    "mapFrameTitle": "Map showing Lancet General Hospital, Addis Ababa",
+    "mapOpen": "Open in Google Maps"
   },
   "form": {
     "name": "Full name",

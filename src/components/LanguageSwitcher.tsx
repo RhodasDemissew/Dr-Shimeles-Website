@@ -12,10 +12,10 @@ export default function LanguageSwitcher() {
           lang={item.code}
           className={item.code === lang ? 'lang-option is-active' : 'lang-option'}
           aria-pressed={item.code === lang}
-          aria-label={item.name}
           onClick={() => setLang(item.code)}
         >
-          {item.label}
+          <span aria-hidden="true">{item.label}</span>
+          <span className="sr-only">{item.name}</span>
         </button>
       ))}
     </div>
