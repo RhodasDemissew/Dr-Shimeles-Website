@@ -2799,8 +2799,9 @@ main {
   }
 }
 
-/* Blog articles: no gold rings, so nothing sits behind the skull's fine lines. */
-.page-header-article::before {
+/* Pages with the 3D skull in the header (procedures and blog articles): no gold rings,
+   so nothing sits behind the skull's fine lines. */
+.page-header-plate::before {
   content: none;
 }
 

@@ -20,7 +20,7 @@ export default function Article() {
   return (
     <article>
       <Seo title={article.title} description={article.excerpt} />
-      <header className="page-header page-header-plate page-header-article">
+      <header className="page-header page-header-plate">
         <div className="container header-plate-grid">
           <div>
             <p className="eyebrow">
