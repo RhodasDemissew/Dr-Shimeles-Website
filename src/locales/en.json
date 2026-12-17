@@ -1,0 +1,545 @@
+{
+  "meta": {
+    "siteName": "Dr. Shimelis Megersa",
+    "defaultTitle": "Dr. Shimelis Megersa | Oral & Maxillofacial Surgeon, Addis Ababa",
+    "locale": "en_US",
+    "defaultDescription": "Consultant oral and maxillofacial surgeon at Lancet General Hospital, Addis Ababa. Orthognathic surgery, dental implants, facial trauma, and TMJ care."
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "expertise": "Expertise",
+    "blog": "Blog",
+    "contact": "Contact",
+    "book": "Book consultation",
+    "tagline": "Maxillofacial Surgeon",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "languageGroup": "Language",
+    "skipToContent": "Skip to content",
+    "reviews": "Reviews"
+  },
+  "home": {
+    "heroTagline": "Oral & maxillofacial surgery, practiced with care.",
+    "lede": "Consultant surgeon for the jaws, face, and mouth: orthognathic surgery, implants, trauma, TMJ, and oral pathology.",
+    "ctaPrimary": "Request a consultation",
+    "ctaSecondary": "View expertise",
+    "metaPractice": "Practice",
+    "metaConsultations": "Consultations",
+    "stripLabel": "Hospitals & clinics",
+    "signatureEyebrow": "Signature care",
+    "signatureTitle": "Surgery of the face, jaws, and mouth",
+    "signatureIntro": "A focused surgical practice, not a general dental menu. Each procedure is explained in plain language.",
+    "allProcedures": "All procedures",
+    "aboutEyebrow": "About",
+    "aboutLink": "Education, hospitals, and memberships",
+    "pullquote": "Individualized treatment plans, from evaluation through recovery, at Lancet General Hospital and affiliated facilities in Addis Ababa.",
+    "faqEyebrow": "Questions",
+    "faqTitle": "Before you book",
+    "faqIntro": "Common questions about expertise, location, recovery, and how to request a visit.",
+    "faqLink": "Contact and hours",
+    "ctaEyebrow": "Consultations",
+    "ctaTitle": "Ready to be seen at Lancet?",
+    "ctaText": "Monday and Wednesday consultation hours, with other locations by appointment.",
+    "ctaButton": "Book consultation",
+    "reviewsEyebrow": "Patient experiences",
+    "reviewsTitle": "Have you been treated by Dr. Shimelis?",
+    "reviewsText": "Your experience helps other patients know what to expect. Reviews are checked before they are published.",
+    "reviewsCta": "Share your experience",
+    "reviewsLink": "Read patient reviews",
+    "metaFocus": "Focus",
+    "metaFocusValue": "{n} surgical areas"
+  },
+  "about": {
+    "seoTitle": "About",
+    "seoDescription": "Education, training, hospital affiliations, and professional memberships of Dr. Shimelis Megersa, consultant oral and maxillofacial surgeon in Addis Ababa.",
+    "eyebrow": "The surgeon",
+    "title": "About Dr. Shimelis Megersa",
+    "intro": "Consultant oral and maxillofacial surgeon in Addis Ababa, with training at Jimma University and St. Paul’s Hospital Millennium Medical College.",
+    "trainingEyebrow": "Training",
+    "educationTitle": "Education",
+    "practiceEyebrow": "Where he practices",
+    "practiceTitle": "Hospitals and clinics",
+    "practiceIntro": "Consultant role at Lancet General Hospital, with current listings at three more Addis Ababa facilities and earlier practice at four others.",
+    "societiesEyebrow": "Professional societies",
+    "membershipsTitle": "Memberships",
+    "focusTitle": "Areas of focus",
+    "currentLabel": "Where he sees patients now",
+    "previousLabel": "Previous practice",
+    "ctaTitle": "Talk through your options",
+    "ctaText": "Request a consultation to discuss your case, your scans and the treatment that fits you.",
+    "ctaButton": "Request a consultation"
+  },
+  "expertise": {
+    "seoTitle": "Areas of expertise",
+    "seoDescription": "Orthognathic surgery, dental implants, facial trauma, TMJ surgery, oral pathology, and complex extractions, explained in plain language.",
+    "eyebrow": "Surgical care",
+    "title": "Areas of expertise",
+    "intro": "Oral and maxillofacial surgery for the jaws, face, and mouth. Select a procedure to read a plain-language overview.",
+    "cardLink": "Read more",
+    "servicesTitle": "Other treatments",
+    "servicesIntro": "Alongside the main procedures above, his listed services include:",
+    "serviceGroups": [
+      {
+        "title": "Surgery of the mouth and jaws",
+        "items": [
+          "Tooth extractions",
+          "Jaw surgery",
+          "Jaw fractures",
+          "Bone grafting",
+          "Cyst enucleation",
+          "Frenectomy",
+          "Apicectomy",
+          "Nerve injury"
+        ]
+      },
+      {
+        "title": "Tumors and infections",
+        "items": [
+          "Oral cancer",
+          "Salivary gland tumors",
+          "Oral cavity infections"
+        ]
+      },
+      {
+        "title": "Teeth and gums",
+        "items": [
+          "Endodontic (root canal) treatment",
+          "Scaling and root planing",
+          "Periodontal (gum) treatment",
+          "Bleeding gums",
+          "Bad breath",
+          "Smile design",
+          "General dental check-up"
+        ]
+      }
+    ]
+  },
+  "procedure": {
+    "breadcrumb": "Expertise",
+    "consultNote": "A consultation is the place to decide whether this procedure is appropriate for you. Bring any scans or referral letters you already have.",
+    "cta": "Request a consultation",
+    "alsoOffered": "Also offered",
+    "relatedTitle": "Other procedures"
+  },
+  "blog": {
+    "seoTitle": "Notes for patients",
+    "seoDescription": "Plain-language articles on wisdom teeth, jaw surgery, implants, and other maxillofacial questions.",
+    "eyebrow": "Journal",
+    "title": "Notes for patients",
+    "intro": "Short, plain-language articles on common maxillofacial questions. These are educational. They are not personal medical advice."
+  },
+  "article": {
+    "breadcrumb": "Journal",
+    "cta": "Request a consultation",
+    "more": "More notes"
+  },
+  "book": {
+    "seoTitle": "Request a consultation",
+    "seoDescription": "Request a consultation with Dr. Shimelis Megersa at Lancet General Hospital, Addis Ababa. Monday and Wednesday consultation hours.",
+    "eyebrow": "Appointments",
+    "title": "Request a consultation",
+    "intro": "Tell us how to reach you and what you would like to discuss. This demo saves the request in your browser until a hospital email or WhatsApp number is connected.",
+    "hoursTitle": "Consultation hours",
+    "whatsapp": "WhatsApp",
+    "whatsappPending": "WhatsApp will appear here once a number is confirmed.",
+    "bringTitle": "What to bring",
+    "bringItems": [
+      "Any X-rays, CT scans or photos of earlier scans",
+      "A referral letter from your dentist or doctor, if you have one",
+      "A list of medicines you take and any allergies",
+      "Your questions, written down"
+    ]
+  },
+  "contact": {
+    "seoTitle": "Contact and hours",
+    "seoDescription": "Consultation hours, location, and frequently asked questions for Dr. Shimelis Megersa at Lancet General Hospital, Addis Ababa.",
+    "eyebrow": "Contact",
+    "title": "How to reach the practice",
+    "intro": "Consultations are listed for Lancet General Hospital in Addis Ababa. Phone, email, and WhatsApp will be published when Dr. Shimelis confirms them.",
+    "locationEyebrow": "Location",
+    "phone": "Phone",
+    "email": "Email",
+    "emailPending": "Direct email to be added.",
+    "formLink": "Go to the full appointment form",
+    "faqEyebrow": "FAQ",
+    "faqTitle": "Frequently asked questions",
+    "locationsTitle": "Where he sees patients",
+    "emergencyTitle": "For a new injury",
+    "emergencyText": "If you have a fresh injury to the face or jaw, go straight to a hospital emergency department. Do not wait for an appointment."
+  },
+  "form": {
+    "name": "Full name",
+    "phone": "Phone",
+    "phonePlaceholder": "+251 …",
+    "hospital": "Preferred hospital",
+    "procedure": "Area of interest",
+    "procedurePlaceholder": "Select a procedure",
+    "generalConsultation": "General consultation",
+    "preferredDay": "Preferred day",
+    "preferredDayPlaceholder": "Monday, Wednesday, or another day",
+    "message": "Message",
+    "submit": "Request appointment",
+    "note": "Demo only. Saved in this browser until email is connected.",
+    "successEyebrow": "Request received",
+    "successTitle": "Thank you. Your consultation request is saved on this device.",
+    "successText": "This is a demo form. It does not yet send a message to the hospital. Please also call Lancet General Hospital to confirm. Once Dr. Shimelis provides a WhatsApp or email, this form will be connected.",
+    "sendAnother": "Send another request"
+  },
+  "footer": {
+    "eyebrow": "Oral & Maxillofacial Surgery",
+    "visit": "Visit",
+    "about": "About",
+    "expertise": "Expertise",
+    "journal": "Journal",
+    "book": "Request an appointment",
+    "contact": "Contact",
+    "memberships": "Memberships",
+    "disclaimer": "This website is for information only and does not replace a clinical consultation, diagnosis, or emergency care.",
+    "location": "Addis Ababa, Ethiopia.",
+    "reviews": "Patient reviews"
+  },
+  "notFound": {
+    "seoTitle": "Page not found",
+    "seoDescription": "The page you were looking for could not be found.",
+    "eyebrow": "Error 404",
+    "title": "This page could not be found",
+    "intro": "The link may be out of date, or the address may have a typo. These pages may help instead.",
+    "home": "Back to home",
+    "expertise": "View expertise",
+    "book": "Request a consultation"
+  },
+  "content": {
+    "doctor": {
+      "name": "Dr. Shimelis Megersa",
+      "shortName": "Dr. Shimelis",
+      "specialty": "Consultant Oral & Maxillofacial Surgeon",
+      "city": "Addis Ababa, Ethiopia",
+      "currentHospital": "Lancet General Hospital"
+    },
+    "hospitals": [
+      {
+        "name": "Lancet General Hospital",
+        "role": "Consultant maxillofacial surgeon",
+        "current": true
+      },
+      {
+        "name": "Ethio Tebib Hospital",
+        "role": "Dental & maxillofacial unit",
+        "current": true
+      },
+      {
+        "name": "Dalian Speciality Dental Clinic",
+        "role": "Oral & maxillofacial surgeon, Bole",
+        "current": true
+      },
+      {
+        "name": "NovoCare Dental & Orthodontic Clinic",
+        "role": "Oral & maxillofacial surgery and implants",
+        "current": true
+      },
+      {
+        "name": "Yekatit 12 Hospital Medical College",
+        "role": "Previous clinical practice",
+        "current": false
+      },
+      {
+        "name": "Sheger Specialty Dental Clinic",
+        "role": "Previous surgical care",
+        "current": false
+      },
+      {
+        "name": "Alert Comprehensive Specialized Hospital",
+        "role": "Previous clinical practice",
+        "current": false
+      },
+      {
+        "name": "Addis Hiwot Hospital",
+        "role": "Previous clinical practice",
+        "current": false
+      }
+    ],
+    "education": [
+      {
+        "title": "Degree in dental medicine",
+        "place": "Jimma University, Department of Dentistry"
+      },
+      {
+        "title": "Residency in maxillofacial surgery",
+        "place": "Jimma University"
+      },
+      {
+        "title": "Subspecialty training in oral and maxillofacial surgery",
+        "place": "St. Paul’s Hospital Millennium Medical College"
+      },
+      {
+        "title": "Further training in dental implantology and prosthodontics",
+        "place": "Implant surgery, including 3D-guided placement"
+      }
+    ],
+    "memberships": [
+      "Ethiopian Dental Professionals Association",
+      "Ethiopian Society of Oral and Maxillofacial Surgery"
+    ],
+    "hours": [
+      {
+        "day": "Monday",
+        "time": "8:00 AM to 4:00 PM"
+      },
+      {
+        "day": "Wednesday",
+        "time": "9:00 AM to 5:00 PM"
+      }
+    ],
+    "hoursNote": "Hours listed are for consultations at Lancet General Hospital. Additional locations are by appointment.",
+    "biography": {
+      "lead": "Dr. Shimelis Megersa is a consultant oral and maxillofacial surgeon in Addis Ababa, focused on surgery of the face, jaws, and mouth.",
+      "paragraphs": [
+        "He provides care for patients with complex dental and medical conditions of the jaws and face, using individualized treatment plans rather than a one-size approach. His work covers orthognathic surgery, dental implant surgery, oral and maxillofacial pathology, facial trauma, temporomandibular joint surgery, and corrective jaw procedures. His complex cases include malignant tumors, TMJ surgery, and orthognathic surgery.",
+        "Dr. Shimelis studied dental medicine at Jimma University, completed residency training in maxillofacial surgery at Jimma University, and continued subspecialty training in oral and maxillofacial surgery at St. Paul’s Hospital Millennium Medical College. He has further training in dental implantology and prosthodontics.",
+        "He sees patients as a consultant maxillofacial surgeon at Lancet General Hospital, and is also listed with the dental and maxillofacial unit of Ethio Tebib Hospital, Dalian Speciality Dental Clinic, and NovoCare Dental & Orthodontic Clinic. He has previously practiced at Yekatit 12 Hospital Medical College, Sheger Specialty Dental Clinic, Alert Comprehensive Specialized Hospital, and Addis Hiwot Hospital.",
+        "He is a member of the Ethiopian Dental Professionals Association and the Ethiopian Society of Oral and Maxillofacial Surgery. Patients can expect careful evaluation, clear explanation of options, and attention from consultation through recovery."
+      ]
+    },
+    "procedures": [
+      {
+        "slug": "orthognathic-surgery",
+        "title": "Orthognathic & jaw corrective surgery",
+        "short": "Surgery to align the jaws, improve bite, breathing, and facial balance.",
+        "summary": "Corrective jaw surgery is used when the upper and lower jaws do not meet properly. Treatment is planned with the patient’s function, comfort, and appearance in mind.",
+        "details": [
+          "Addresses bite problems that braces alone cannot fully correct.",
+          "May help with chewing, speech, and in selected cases breathing.",
+          "Planning is individualized after clinical examination and imaging."
+        ]
+      },
+      {
+        "slug": "dental-implants",
+        "title": "Dental implant surgery",
+        "short": "Surgical placement of implants to replace missing teeth with a stable foundation.",
+        "summary": "Implants can restore a single tooth or several missing teeth. When bone is limited, grafting may be part of the plan.",
+        "details": [
+          "Used for single, multiple, or more extensive tooth replacement.",
+          "Bone grafting is available when the jaw needs more support.",
+          "3D-guided implant surgery is available for precise placement.",
+          "The surgical plan is matched to the patient’s mouth and health."
+        ]
+      },
+      {
+        "slug": "facial-trauma",
+        "title": "Maxillofacial trauma",
+        "short": "Care for jaw fractures, facial injuries, and related emergency reconstruction.",
+        "summary": "Injuries to the jaws and face need specialist repair so that bite, speech, and appearance can be restored as well as possible.",
+        "details": [
+          "Includes jaw fractures and other injuries of the facial skeleton.",
+          "Treatment aims to restore function as well as form.",
+          "Urgent cases should be assessed at a hospital where Dr. Shimelis practices."
+        ]
+      },
+      {
+        "slug": "tmj-surgery",
+        "title": "TMJ surgery",
+        "short": "Surgical care for selected temporomandibular joint problems.",
+        "summary": "Not every jaw-joint problem needs an operation. When surgery is appropriate, the goal is to reduce pain and improve jaw movement.",
+        "details": [
+          "Evaluation comes first. Many TMJ conditions are managed without surgery.",
+          "Surgery is reserved for selected cases after a full assessment.",
+          "Recovery guidance is part of the treatment plan."
+        ]
+      },
+      {
+        "slug": "oral-pathology",
+        "title": "Oral pathology & tumors",
+        "short": "Diagnosis and surgical treatment of cysts, tumors, and other lesions of the mouth and jaws.",
+        "summary": "Lumps, cysts, and tumors in the mouth or jaws should be examined promptly. Treatment may include biopsy, removal, and reconstruction when needed.",
+        "details": [
+          "Covers cysts, salivary gland tumors, and other oral lesions.",
+          "Malignant tumors require coordinated, specialist care.",
+          "Early assessment helps protect function and appearance."
+        ]
+      },
+      {
+        "slug": "wisdom-teeth",
+        "title": "Wisdom teeth & complex extractions",
+        "short": "Removal of wisdom teeth and other teeth that are difficult or impacted.",
+        "summary": "Impacted or poorly positioned wisdom teeth can cause pain, infection, or damage to nearby teeth. Removal is planned to protect nerves and neighboring structures.",
+        "details": [
+          "Indicated for pain, infection, crowding, or cysts around wisdom teeth.",
+          "Complex extractions are handled with surgical technique, not force.",
+          "Recovery time varies; most people improve over days to a few weeks."
+        ]
+      },
+      {
+        "slug": "cleft-lip-palate",
+        "title": "Cleft lip and palate",
+        "short": "Surgical care as part of treatment for cleft lip and palate.",
+        "summary": "Cleft care is usually shared across a team. Surgical treatment of the lip, palate, and related jaw problems is part of that pathway.",
+        "details": [
+          "Surgery is coordinated with other specialists when needed.",
+          "Timing depends on the child’s age and the type of cleft.",
+          "Families receive a clear explanation of the proposed sequence of care."
+        ]
+      },
+      {
+        "slug": "reconstructive-surgery",
+        "title": "Reconstructive surgery",
+        "short": "Reconstruction after trauma, tumor surgery, or congenital differences.",
+        "summary": "After injury or removal of disease, reconstruction helps restore the jaws, face, and oral function as far as the case allows.",
+        "details": [
+          "May follow trauma, tumor removal, or congenital conditions.",
+          "Bone grafting and related techniques are used when indicated.",
+          "The plan is discussed in detail before surgery."
+        ]
+      }
+    ],
+    "articles": [
+      {
+        "slug": "when-wisdom-teeth-need-a-surgeon",
+        "title": "When wisdom teeth need a surgeon",
+        "date": "March 2026",
+        "excerpt": "Not every wisdom tooth has to come out. Here is how a maxillofacial surgeon decides, and what recovery usually looks like.",
+        "body": [
+          "Wisdom teeth are the last molars to appear. When there is enough space and they come through cleanly, they may be left alone. When they are impacted, partly erupted, or causing infection, a surgical extraction is often the safer path.",
+          "A consultation typically includes an examination and imaging. The surgeon looks at the position of the tooth, nearby nerves, and whether there is already decay, a cyst, or damage to the second molar.",
+          "Recovery is different for each person. Swelling and soreness are common in the first days. Many patients return to light activity within a week; more involved cases can take longer. You will receive written aftercare, including how to keep the site clean and when to call if something does not feel right.",
+          "This article is for general information. Only an in-person assessment can say whether your wisdom teeth should be removed."
+        ],
+        "illustration": "wisdom-teeth"
+      },
+      {
+        "slug": "what-to-expect-from-corrective-jaw-surgery",
+        "title": "What to expect from corrective jaw surgery",
+        "date": "February 2026",
+        "excerpt": "Orthognathic surgery is planned, not rushed. A look at evaluation, the operation, and the weeks that follow.",
+        "body": [
+          "Corrective jaw surgery, or orthognathic surgery, repositions the jaws when the bite cannot be fully treated with orthodontics alone. People may be referred for difficulty chewing, facial imbalance, or related functional problems.",
+          "The first visits are about diagnosis. Photographs, models or scans, and a discussion of goals come before any date is set. In many cases an orthodontist is part of the plan so that the teeth and jaws finish in a stable relationship.",
+          "Hospital stay and recovery depend on the procedure. Soft foods, swelling, and limited jaw opening are expected at first. Follow-up visits check healing and the bite. Most people see function improve as swelling settles over weeks; full recovery can take longer.",
+          "Bring your questions to the consultation. You should leave knowing why surgery is being offered, what alternatives exist, and what the recovery will ask of you."
+        ],
+        "illustration": "orthognathic-surgery"
+      },
+      {
+        "slug": "facial-injuries-specialist-care",
+        "title": "Facial injuries: why specialist care matters",
+        "date": "January 2026",
+        "excerpt": "A broken jaw is not only a bone injury. Bite, speech, and appearance all depend on how it is repaired.",
+        "body": [
+          "Injuries to the face and jaws are different from injuries to an arm or leg. The pieces that are broken also have to meet so that teeth fit, the mouth opens, and the face looks like the person you know.",
+          "A maxillofacial surgeon assesses fractures of the jaws, cheekbones, and related structures, and looks for injuries to teeth, nerves, and the airway. Treatment may involve wiring, plates, or other fixation, chosen so that the bite is restored as accurately as possible.",
+          "If you or a family member has a facial injury, seek emergency care first. Ask to be seen by a surgeon who regularly treats maxillofacial trauma. After the acute repair, follow-up is important. Small bite changes are easier to address early.",
+          "This page does not replace emergency care. For a new injury, go to a hospital. For planned follow-up with Dr. Shimelis, use the appointment request on this site."
+        ],
+        "illustration": "facial-trauma"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What are Dr. Shimelis Megersa’s areas of expertise?",
+        "answer": "He focuses on oral and maxillofacial surgery: wisdom tooth removal, dental implants, corrective jaw surgery, facial injuries, TMJ surgery, oral pathology, and related reconstructive procedures."
+      },
+      {
+        "question": "Where does he practice?",
+        "answer": "He is a consultant maxillofacial surgeon at Lancet General Hospital in Addis Ababa, and is also listed at Ethio Tebib Hospital, Dalian Speciality Dental Clinic (Bole), and NovoCare Dental & Orthodontic Clinic. He has previously practiced at Yekatit 12 Hospital Medical College, Sheger Specialty Dental Clinic, Alert Comprehensive Specialized Hospital, and Addis Hiwot Hospital."
+      },
+      {
+        "question": "How do I book an appointment?",
+        "answer": "Use the appointment request on this website, or contact Lancet General Hospital to be scheduled. A phone or WhatsApp number will be added here once the doctor confirms it."
+      },
+      {
+        "question": "How long is recovery after surgery?",
+        "answer": "It depends on the procedure and the person. Some extractions settle in days; more involved jaw surgery can take one to twelve weeks for substantial recovery. You will receive a specific plan after your consultation."
+      },
+      {
+        "question": "Do I need a referral?",
+        "answer": "A referral from a dentist or physician is helpful, especially for complex surgery, but you may also request a consultation directly. Bring any X-rays or reports you already have."
+      },
+      {
+        "question": "How long is recovery after surgery?",
+        "answer": "It depends on the procedure and on the patient. Recovery usually takes between 1 and 12 weeks. Dr. Shimelis will explain what to expect for your treatment at the consultation."
+      }
+    ]
+  },
+  "explorer": {
+    "eyebrow": "Anatomy atlas",
+    "title": "Where each procedure happens",
+    "intro": "Select a marked point on the skull, or a procedure from the list, to see which part of the face and jaws it treats.",
+    "hint": "Select a point on the skull or a name below",
+    "listLabel": "Procedures",
+    "readMore": "Read about this procedure",
+    "stageLabel": "3D skull. Drag it, or use the arrow keys, to turn it.",
+    "dragHint": "Drag to turn the skull",
+    "jawLabel": "Open the jaw",
+    "resetView": "Reset view"
+  },
+  "journey": {
+    "eyebrow": "Your visit",
+    "title": "From first visit to full recovery",
+    "intro": "What usually happens at each stage. Your own plan is agreed with you at the consultation.",
+    "prev": "Previous step",
+    "next": "Next step",
+    "steps": [
+      {
+        "title": "Consultation",
+        "text": "You describe the problem and your goals. Dr. Shimelis examines your mouth, jaws and face, and reviews any X-rays, scans or referral letters you bring."
+      },
+      {
+        "title": "Imaging",
+        "text": "X-rays or 3D scans show the bone, teeth, nerves and joints in detail. For implants and jaw surgery, these images are used to plan the exact position of each step."
+      },
+      {
+        "title": "Treatment plan",
+        "text": "You receive a clear explanation of the options, including non-surgical ones, what each involves, and the expected recovery, so you can decide with full information."
+      },
+      {
+        "title": "Surgery",
+        "text": "The procedure takes place at the hospital or clinic agreed in your plan. Depending on the operation, this may be a day procedure or include a hospital stay."
+      },
+      {
+        "title": "Recovery and follow-up",
+        "text": "You go home with written aftercare instructions. Follow-up visits check healing, the bite and comfort, and any adjustments are made early."
+      }
+    ]
+  },
+  "reviews": {
+    "seoTitle": "Patient reviews",
+    "seoDescription": "Read and share patient experiences of treatment with Dr. Shimelis Megersa, oral and maxillofacial surgeon in Addis Ababa.",
+    "eyebrow": "Patient reviews",
+    "title": "Patient experiences",
+    "intro": "Read what patients say about their care, or share your own. Every review is checked before it appears.",
+    "listTitle": "Reviews",
+    "emptyTitle": "No reviews published yet",
+    "emptyText": "Patient reviews will appear here once they have been checked. If you have been treated by Dr. Shimelis, you can be the first to share your experience.",
+    "pendingLabel": "Waiting for approval. Only you can see this.",
+    "anonymous": "Patient",
+    "formTitle": "Share your experience",
+    "name": "Your name",
+    "nameHint": "First name or initials are enough.",
+    "procedure": "Treatment you had",
+    "procedurePlaceholder": "Select a treatment (optional)",
+    "rating": "Your rating",
+    "ratingNames": [
+      "Poor",
+      "Fair",
+      "Good",
+      "Very good",
+      "Excellent"
+    ],
+    "ratingRequired": "Choose a rating from 1 to 5 stars.",
+    "experience": "Your experience",
+    "experienceHint": "What went well, and what could be better? Please leave out private medical details.",
+    "experienceTooShort": "Please write at least 20 characters.",
+    "consent": "I agree that this review may be published on this website.",
+    "submit": "Submit review",
+    "successTitle": "Thank you for your review",
+    "successText": "Your review has been saved and will appear after it is checked. This prototype saves it on this device only, until reviews are connected to the practice.",
+    "writeAnother": "Write another review",
+    "guidelinesTitle": "Before you write",
+    "guidelines": [
+      "Describe your own experience of care.",
+      "Do not include phone numbers, test results or other private details.",
+      "Reviews with offensive language are not published."
+    ],
+    "starsOutOf": "{n} out of 5 stars"
+  }
+}
